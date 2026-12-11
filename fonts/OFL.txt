@@ -1,0 +1,8 @@
+Fraunces
+Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+
+Source Sans 3
+Copyright 2010-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States and/or other countries.
+
+Both fonts are licensed under the SIL Open Font License, Version 1.1.
+The full license text is in Fraunces-OFL.txt and SourceSans3-OFL.txt in this folder.
